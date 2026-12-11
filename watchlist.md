@@ -8,7 +8,12 @@ Priority: **A** = act this month. **B** = position this quarter. **C** = monitor
 
 ## Open solicitations with a deadline
 
-None confirmed as of 2026-12-11. Bid pages could not be opened, so this is not a confirmed absence.
+None found as of 2026-12-11.
+
+- Jenks: no open bid postings (Official, page read). https://www.jenks.com/Bids.aspx
+- Sand Springs: no open bid postings (Official, page read). https://www.sandspringsok.gov/Bids.aspx
+- City of Tulsa: the construction bids page lists six civil construction bids and no A/E notice (Official, page read). https://www.cityoftulsa.org/government/departments/engineering-services/construction-bids/
+- Not checked: Broken Arrow, Tulsa Public Schools and Osage Nation refuse automated access. Tulsa County and Ada sit on hosts not yet allowed.
 
 ## Public work: design not yet awarded (as far as found)
 
@@ -16,8 +21,8 @@ None confirmed as of 2026-12-11. Bid pages could not be opened, so this is not a
 |---|---|---|---|---|---|---|
 | A | City of Broken Arrow | 2026 GO bond buildings: Fire Station 9, Elam Park community center, Central Park community center, Senior Center expansion, Arts @302, Military History Center, Museum, South BA Library, animal shelter expansion | $415M bond; Prop 2 $56M, Prop 3 $74M, Prop 4 $65M | Passed Apr 7, 2026. No architect found for any building. RFQs expected. | Official | https://www.brokenarrowok.gov/government/operations/capital-operational-programs/2026-general-obligation-bond |
 | A | Tulsa Public Schools | Architect roster for 2026 bond (RFQ 26049) | $609M bond | RFQ closed Jun 30, 2026. Selected firms not found. Check board agendas. | Listing | https://www.tulsaschools.org/about/teams/facilities/bond-projects |
-| A | City of Tulsa | BOK Center and Arvest Convention Center interiors, if hotel tax passed | About $80M revenue bonds | Nov 3, 2026 vote. Result not found. | Official | https://www.tulsacouncil.org/post/hotel-guest-tax-proposal-heads-to-tulsa-voters |
-| B | City of Bartlesville | Municipal buildings and parks from Feb 2026 election; City Hall renovation | Municipal buildings $7.36M; parks $3.0M to $3.5M | All five propositions passed Feb 10, 2026. No architect found. City Hall renovation "kicked off" Jan 2026, designer not found. | Official | https://www.cityofbartlesville.org/election-2026/election-2026-the-projects/ |
+| A | City of Tulsa | BOK Center and Arvest Convention Center improvements, if hotel tax passed. First major BOK Center renovation since 2008. | $128M total ($80M revenue bonds plus $48M on hand) | Nov 3, 2026 vote. Result not found. Tax effective Jan 1, 2027 if approved. Venue operator is Oak View Group. | Official | https://www.tulsacouncil.org/post/hotel-guest-tax-proposal-heads-to-tulsa-voters |
+| C | City of Bartlesville | Feb 2026 election projects; City Hall renovation | $7.36M "municipal buildings and equipment" is almost all equipment (page read). Building scope is small: golf storage facility $115K, library elevator $300K, Community Center lighting $800K. | All five propositions passed Feb 10, 2026. City Hall renovation "kicked off" Jan 2026, designer not found. | Official | https://www.cityofbartlesville.org/election-2026/election-2026-the-projects/ |
 | B | Bartlesville Public Schools | 2026 bond: middle school entrance, HS weight room, extracurricular annex | $40.975M | Passed Aug 25, 2026. Architect not found. Keleher has presented prior bond updates. | News | https://www.kgou.org/politics-and-government/2026-08-26/bartlesville-noble-voters-pass-multimillion-dollar-school-bond-packages |
 | B | City of Ada | Sports Complex multi-use building | Related civil package listed at $34M | RFQ window Dec 11, 2025 to Feb 9, 2026. Award not found. | Listing | https://projects.constructconnect.com/details/6364934-rfq-design-ada-sports-complex-and-recreation-area-including-multi-use-facility&find_loc=oklahoma-74820 |
 | B | City of Ada | "Penny" sales tax capital program | About $72M current projects | 15-year extension passed 2023. Project list not found. | News | https://growada.com/adas-growth-in-motion/ |

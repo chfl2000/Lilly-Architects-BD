@@ -8,7 +8,7 @@ Checked on each run. "Unverified URL" means the address came from a search resul
 - City of Tulsa purchasing (RFPs): https://www.cityoftulsa.org/purchasing
 - City capital projects quarterly tabulation (shows designer and advertise date per project): https://www.cityoftulsa.org/media/31490/quarterlyreporttabulation-fy27-cabs-081226.pdf (find the newest edition)
 - Tulsa City Council recaps and agendas: https://www.tulsacouncil.org
-- Tulsa County: vendor portal URL not found. Proxy: https://starbridge.ai/buyer/tulsa-county
+- Tulsa County main site redirects to https://www2.tulsacounty.org/ (host not yet allowed). Vendor portal URL not found. Proxy: https://starbridge.ai/buyer/tulsa-county
 - Tulsa County commissioner meeting notes: https://tulsa-ok.documenters.org/agencies/tulsa-board-of-county-commissioners-1846
 - Tulsa Public Schools bond projects and board agendas: https://www.tulsaschools.org/about/teams/facilities/bond-projects
 - Tulsa Airport business opportunities: https://flytulsa.com/business/business-opportunities/
@@ -23,7 +23,9 @@ Checked on each run. "Unverified URL" means the address came from a search resul
 - Broken Arrow bond site: https://www.buildourfutureba.org/
 - Broken Arrow solicitations (individual listing; landing page unverified): https://www.brokenarrowok.gov/Home/Components/RFP/RFP/953/1066
 - Broken Arrow news: https://basentinel.com/
+- Jenks bids (verified): https://www.jenks.com/Bids.aspx
 - Jenks agendas: https://www.jenks.com/AgendaCenter
+- Sand Springs bids (verified): https://www.sandspringsok.gov/Bids.aspx
 - Sand Springs agendas: https://www.sandspringsok.gov/AgendaCenter
 - Sand Springs projects: https://www.sandspringsok.gov/668/Current-City-Projects
 - Sapulpa: https://www.sapulpaok.gov/ and https://sapulpatimes.com/category/sapulpa-organizations/sapulpa-city-council/
@@ -75,6 +77,12 @@ Checked on each run. "Unverified URL" means the address came from a search resul
 - ConstructConnect Tulsa: https://projects.constructconnect.com/market-report/tulsa-construction-bids
 - Oklahoma Bids: https://www.oklahomabids.com/
 - Council meeting summaries (AI-generated; treat as unverified): https://citizenportal.ai
+
+## Access notes
+
+- Read directly on 2026-12-11: City of Tulsa, Tulsa City Council, Jenks, Sand Springs, Bartlesville.
+- Refuse automated access (site returns 403): brokenarrowok.gov, tulsaschools.org, osagenation-nsn.gov.
+- City of Tulsa A/E services are handled by Engineering Services, not Purchasing. The purchasing page names LaNay Cosby as the contact for A/E and construction bid questions.
 
 ## Gaps to close
 
