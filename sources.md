@@ -8,7 +8,7 @@ Checked on each run. "Unverified URL" means the address came from a search resul
 - City of Tulsa purchasing (RFPs): https://www.cityoftulsa.org/purchasing
 - City capital projects quarterly tabulation (shows designer and advertise date per project): https://www.cityoftulsa.org/media/31490/quarterlyreporttabulation-fy27-cabs-081226.pdf (find the newest edition)
 - Tulsa City Council recaps and agendas: https://www.tulsacouncil.org
-- Tulsa County main site redirects to https://www2.tulsacounty.org/ (host not yet allowed). Vendor portal URL not found. Proxy: https://starbridge.ai/buyer/tulsa-county
+- Tulsa County main site redirects to https://www2.tulsacounty.org/. Vendor portal URL not found. Proxy: https://starbridge.ai/buyer/tulsa-county
 - Tulsa County commissioner meeting notes: https://tulsa-ok.documenters.org/agencies/tulsa-board-of-county-commissioners-1846
 - Tulsa Public Schools bond projects and board agendas: https://www.tulsaschools.org/about/teams/facilities/bond-projects
 - Tulsa Airport business opportunities: https://flytulsa.com/business/business-opportunities/

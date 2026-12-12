@@ -13,7 +13,7 @@ None found as of 2026-12-11.
 - Jenks: no open bid postings (Official, page read). https://www.jenks.com/Bids.aspx
 - Sand Springs: no open bid postings (Official, page read). https://www.sandspringsok.gov/Bids.aspx
 - City of Tulsa: the construction bids page lists six civil construction bids and no A/E notice (Official, page read). https://www.cityoftulsa.org/government/departments/engineering-services/construction-bids/
-- Not checked: Broken Arrow, Tulsa Public Schools and Osage Nation refuse automated access. Tulsa County and Ada sit on hosts not yet allowed.
+- Not checked: Broken Arrow, Tulsa Public Schools and Osage Nation refuse automated access. Tulsa County and Ada were allowed after this pass; the next run reads them.
 
 ## Public work: design not yet awarded (as far as found)
 
