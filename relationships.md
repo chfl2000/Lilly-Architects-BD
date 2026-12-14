@@ -1,6 +1,6 @@
 # Relationships
 
-Last updated: 2026-12-11
+Last updated: 2026-12-14
 
 Names come from official pages or news reports found by search. Titles change; confirm before reaching out. "Not found" means the search did not surface a name.
 
@@ -19,7 +19,7 @@ Chris to add: past clients, board seats, and personal relationships by entity. T
 
 | Entity | Person | Role | Why it matters | Next step |
 |---|---|---|---|---|
-| Tulsa County | Stan Sallee | Commissioner, District 1 | Term reported to end Jan 4, 2027; successor not checked | Confirm who takes the seat; introduce early |
+| Tulsa County | Stan Sallee | Commissioner, District 1 | Listed as a candidate in the June 2026 primary guide. November result not found. | Confirm the outcome |
 | Tulsa County | Lonnie Sims | Commissioner, District 2 | D2 Maintenance Facility is a current project | Maintain |
 | Tulsa County | Kelly Dunkerley | Commissioner, District 3 | Votes on all county selections | Maintain |
 | City of Tulsa | Monroe Nichols | Mayor | Sets capital priorities | Not found: city engineer, facilities and purchasing contacts |
@@ -33,6 +33,7 @@ Chris to add: past clients, board seats, and personal relationships by entity. T
 | City of Sand Springs | Jim Spoon | Mayor | | |
 | City of Sapulpa | Joan Riley | City Manager (not confirmed for 2026) | Incumbent architect is entrenched | Low priority |
 | City of Sapulpa | Craig Henderson | Mayor | | |
+| City of Sapulpa | Vacant | Economic Development Director; the city is hiring (posting read Dec 14, 2026). Role covers downtown revitalization. | A new person with no set habits | Watch for the hire |
 | City of Coweta | Lisa Taylor | City Manager, started Oct 2026 | New manager; no set consultant habits yet | Introduction |
 | City of Claremore | John Feary | City Manager | $75M sales tax program; betterment fund | |
 | City of Claremore | Debbie Long | Mayor (term to Apr 2027) | | |
@@ -40,7 +41,8 @@ Chris to add: past clients, board seats, and personal relationships by entity. T
 | City of Claremore | Meggie Froman-Knight | CIEDA Executive Director (2024 source; spelling varies) | Industrial and commercial prospects | Confirm |
 | City of Claremore | Anita Miller | Main Street Program Manager | Facade grants, historic downtown work | |
 | City of Bartlesville | Laura Sanders | Interim City Manager since Aug 12, 2026 | Permanent hire pending | Watch for the appointment |
-| City of Bartlesville | James Curd Jr. | Mayor | | |
+| City of Bartlesville | Jim Curd | Mayor, renamed Dec 7, 2026 for a second term. Sits on the Bartlesville Development Authority and Park Board. | Confirmed on the city site | |
+| City of Bartlesville | Aaron Kirkpatrick | Vice Mayor, named Dec 7, 2026 | | |
 | City of Bartlesville | Keith Henry | Public Works Director | Municipal building projects | |
 | Bartlesville Development Authority | Chris Batchelder | Head since Feb 2, 2026 | Commercial and industrial prospects | |
 | Bartlesville Public Schools | LaDonna Chancellor | Superintendent | $41M bond | |
@@ -79,4 +81,5 @@ Chris to add: past clients, board seats, and personal relationships by entity. T
 | Keleher; Ambler | Bartlesville |
 | Parkhill; LWPB | Rogers State University |
 | FSB | Chickasaw Nation, Ada |
+| GH2 | Also Broken Arrow fire stations (designed the two newest and Fire Station 8, selected among eight firms in 2024) |
 | Out-of-state leads on marquee work | SmithGroup, DLR Group, Safdie |

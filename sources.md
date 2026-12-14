@@ -5,10 +5,10 @@ Checked on each run. "Unverified URL" means the address came from a search resul
 ## Tulsa
 
 - City of Tulsa construction bids and LOI/SOQ notices: https://www.cityoftulsa.org/government/departments/engineering-services/construction-bids/
-- City of Tulsa purchasing (RFPs): https://www.cityoftulsa.org/purchasing
+- City of Tulsa purchasing, open items (verified): https://www.cityoftulsa.org/government/departments/finance/selling-to-the-city/bid-opportunities-and-results/
 - City capital projects quarterly tabulation (shows designer and advertise date per project): https://www.cityoftulsa.org/media/31490/quarterlyreporttabulation-fy27-cabs-081226.pdf (find the newest edition)
 - Tulsa City Council recaps and agendas: https://www.tulsacouncil.org
-- Tulsa County main site redirects to https://www2.tulsacounty.org/. Vendor portal URL not found. Proxy: https://starbridge.ai/buyer/tulsa-county
+- Tulsa County (verified): https://www2.tulsacounty.org/ and agendas at https://www2.tulsacounty.org/government/agendas/ (agenda list loads by script). Vendor portal URL not found. Proxy: https://starbridge.ai/buyer/tulsa-county
 - Tulsa County commissioner meeting notes: https://tulsa-ok.documenters.org/agencies/tulsa-board-of-county-commissioners-1846
 - Tulsa Public Schools bond projects and board agendas: https://www.tulsaschools.org/about/teams/facilities/bond-projects
 - Tulsa Airport business opportunities: https://flytulsa.com/business/business-opportunities/
@@ -28,8 +28,10 @@ Checked on each run. "Unverified URL" means the address came from a search resul
 - Sand Springs bids (verified): https://www.sandspringsok.gov/Bids.aspx
 - Sand Springs agendas: https://www.sandspringsok.gov/AgendaCenter
 - Sand Springs projects: https://www.sandspringsok.gov/668/Current-City-Projects
+- Sapulpa GO bond status (verified): https://www.sapulpaok.gov/vnews/display.v/ART/64074d4a64f6b
 - Sapulpa: https://www.sapulpaok.gov/ and https://sapulpatimes.com/category/sapulpa-organizations/sapulpa-city-council/
-- Coweta: https://cityofcoweta-ok.gov/
+- Coweta bids (verified): https://cityofcoweta-ok.gov/Bids.aspx
+- Claremore bids (list loads by script; not readable): https://claremore.com/bids/
 - Claremore: https://claremore.com/ and https://www.claremoreprogress.com/
 
 ## Outlying cities
@@ -37,7 +39,7 @@ Checked on each run. "Unverified URL" means the address came from a search resul
 - Bartlesville city news and council packets: https://www.cityofbartlesville.org/
 - Bartlesville news: https://bartlesvilleradio.com/pages/news
 - Bartlesville schools bond: https://www.bps-ok.org/page/bruinbond
-- Ada (solicitation PDFs under /files/rfps/): https://adaok.com/
+- Ada bids (verified): https://www.adaok.com/bids.aspx
 - Ada economic news: https://growada.com/
 - Bristow: https://cityofbristowok.org/
 - Henryetta agendas: https://henryetta.gov/agendas/
@@ -80,7 +82,10 @@ Checked on each run. "Unverified URL" means the address came from a search resul
 
 ## Access notes
 
-- Read directly on 2026-12-11: City of Tulsa, Tulsa City Council, Jenks, Sand Springs, Bartlesville.
+- Read directly on 2026-12-14: City of Tulsa, Tulsa City Council, Tulsa County, Jenks, Sand Springs, Sapulpa, Coweta, Bartlesville, Ada, Henryetta.
+- Not on the allowed list: www.cityofbristowok.org. The Tulsa World and Tulsa Flyer carry most local results and are also not on the list; they are reached through search summaries only.
+- Moved or missing (404): the OMES consultant registration page and the Route 66 grant page at the addresses below. Find the current addresses.
+- Henryetta's agenda page shows nothing newer than 2018.
 - Refuse automated access (site returns 403): brokenarrowok.gov, tulsaschools.org, osagenation-nsn.gov.
 - City of Tulsa A/E services are handled by Engineering Services, not Purchasing. The purchasing page names LaNay Cosby as the contact for A/E and construction bid questions.
 
